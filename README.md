@@ -3,11 +3,12 @@
 A simple comamand-line application written in Go to fetch and display public events for a specific Github user. This app uses the Github Events API and provides a quick overview of public recent actions.
 
 # Instalation (Linux)
-
-- git clone git@github.com:HigorRamosM/github-activity.git
-- cd github-activity
-- go build -o github-activity
-- chmod +x github-activity
+```
+git clone git@github.com:HigorRamosM/github-activity.git
+cd github-activity
+go build -o github-activity
+chmod +x github-activity
+```
 
 # Instalation (Windows)
 ```
