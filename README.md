@@ -23,6 +23,6 @@ The CLI accepts a single argument: the Github username.
 ## Example
 github-activity username
 ## Output
-2026/01/22 - pushed to username/new-repo
-2026/01/20 - starred otheruser/repo
-2026/01/18 - created repo: username/new-repo
+- 2026/01/22 - pushed to username/new-repo
+- 2026/01/20 - starred otheruser/repo
+- 2026/01/18 - created repo: username/new-repo
