@@ -35,3 +35,5 @@ github-activity username
 2026/01/20 - starred otheruser/repo
 2026/01/18 - created repo: username/new-repo
 ```
+
+https://roadmap.sh/projects/github-user-activity
